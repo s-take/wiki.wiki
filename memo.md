@@ -42,6 +42,10 @@ Chef-ServerやChef-zeroとかありますが、今回私は、Chef-provisioning�
 パスワードは Chef の databags という機能を使っており、デフォルトはmypassになってます。変更したいときは以下のようにコマンドを実行してください。
 ceilometerを入れるときは
 
+```
+knife solo data bag create user_passwords openstack --secret-file .chef/encrypted_data_bag_secret
+```
+
 ### ノードを分けたい
 ロールで振り分けます。
 
